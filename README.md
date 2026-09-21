@@ -154,7 +154,7 @@ python main3_eval.py \
 
 # ⭐ Reference
 
-For any questions, please feel free to reach me at [jiaqi.yang@wisc.edu](mailto:jiaqi.yang@wisc.edu)
+For any questions, please feel free to reach me at [jiaqi.yang@wisc.edu](mailto:jiaqi.yang@wisc.edu).
 If you find UniTree helpful, please give a ⭐ and cite it as follows:
 
 ```
